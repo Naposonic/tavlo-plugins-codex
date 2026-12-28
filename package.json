@@ -89,7 +89,7 @@
     "@deepseek-ai/dsh-subprocess": ">=0.3.0-rc.1 <0.4.0 || 0.4.0-rc.1",
     "@deepseek-ai/dsh-tools": ">=0.3.0-rc.1 <0.4.0 || 0.4.0-rc.1",
     "@deepseek-ai/dsh-user-approval": ">=0.3.0-rc.1 <0.4.0 || 0.4.0-rc.1",
-    "@deepseek-ai/schemastery": "~3.20.0"
+    "@deepseek-ai/schemastery": "~3.21.0"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-goal": {
